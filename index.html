@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стоматологічна Клініка Premium | Професійна стоматологія</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+</head>
+<body>
+    <!-- Прелоадер -->
+    <div class="preloader">
+        <div class="loader">
+            <i class="fas fa-tooth"></i>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <i class="fas fa-tooth"></i>
+                    <span>Dental <span class="premium">Premium</span></span>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link">Головна</a></li>
+                    <li><a href="#about" class="nav-link">Про нас</a></li>
+                    <li><a href="#services" class="nav-link">Послуги</a></li>
+                    <li><a href="#team" class="nav-link">Лікарі</a></li>
+                    <li><a href="#reviews" class="nav-link">Відгуки</a></li>
+                    <li><a href="#contact" class="nav-link">Контакти</a></li>
+                </ul>
+                <div class="nav-right">
+                    <a href="tel:+380501234567" class="phone-btn">
+                        <i class="fas fa-phone"></i>
+                        <span>+38 (050) 123-45-67</span>
+                    </a>
+                    <button class="appointment-btn" onclick="openModal()">Записатися</button>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content" data-aos="fade-up">
+                <h1 class="hero-title">
+                    Ваша посмішка — <br>
+                    <span class="gradient-text">наш пріоритет</span>
+                </h1>
+                <p class="hero-subtitle">Преміум стоматологічні послуги з використанням новітніх технологій та індивідуальним підходом до кожного пацієнта</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="openModal()">
+                        <span>Записатися на прийом</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <a href="#services" class="btn btn-outline">
+                        <span>Наші послуги</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Років досвіду</div>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="stat-number">10,000+</div>
+                        <div class="stat-label">Задоволених пацієнтів</div>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Гарантія якості</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Про нас</span>
+                <h2 class="section-title">Стоматологія преміум класу</h2>
+                <p class="section-description">Ми створюємо здорові та красиві посмішки, використовуючи передові технології</p>
+            </div>
+            <div class="about-content">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="about-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800" alt="Стоматологічна клініка">
+                        <div class="about-badge">
+                            <i class="fas fa-award"></i>
+                            <span>Сертифікована<br>клініка</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text" data-aos="fade-left">
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-microscope"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h3>Німецьке обладнання</h3>
+                                <p>Використовуємо тільки найсучасніше обладнання від світових лідерів</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-user-md"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h3>Досвідчені лікарі</h3>
+                                <p>Наша команда — провідні спеціалісти з міжнародними сертифікатами</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h3>Безболісне лікування</h3>
+                                <p>Сучасна анестезія та комфортна атмосфера під час процедур</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h3>Гарантія якості</h3>
+                                <p>Надаємо довгострокову гарантію на всі види робіт</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Наші послуги</span>
+                <h2 class="section-title">Комплексна стоматологічна допомога</h2>
+                <p class="section-description">Професійні рішення для здоров'я та краси вашої посмішки</p>
+            </div>
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-teeth"></i>
+                    </div>
+                    <h3 class="service-title">Імплантація та видалення</h3>
+                    <p class="service-description">Імплантація та видалення зубів будь-якої складності з використанням 3D-технологій та новітніх систем імплантатів</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> 3D планування імплантації</li>
+                        <li><i class="fas fa-check"></i> Швейцарські імплантати</li>
+                        <li><i class="fas fa-check"></i> Безболісне видалення</li>
+                        <li><i class="fas fa-check"></i> Довічна гарантія</li>
+                    </ul>
+                    <button class="service-btn" onclick="openModal('implantation')">
+                        <span>Дізнатися більше</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card service-featured" data-aos="fade-up" data-aos-delay="200">
+                    <div class="featured-badge">Популярне</div>
+                    <div class="service-icon">
+                        <i class="fas fa-grip-lines"></i>
+                    </div>
+                    <h3 class="service-title">Брекет-системи</h3>
+                    <p class="service-description">Сучасні брекет-системи для ідеального прикусу: металеві, сапфірові, керамічні та невидимі елайнери</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Елайнери Invisalign</li>
+                        <li><i class="fas fa-check"></i> Сапфірові брекети</li>
+                        <li><i class="fas fa-check"></i> 3D моделювання результату</li>
+                        <li><i class="fas fa-check"></i> Комфортне носіння</li>
+                    </ul>
+                    <button class="service-btn" onclick="openModal('braces')">
+                        <span>Дізнатися більше</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h3 class="service-title">Лікування під мікроскопом</h3>
+                    <p class="service-description">Ендодонтичне лікування кореневих каналів під дентальним мікроскопом з 40-кратним збільшенням</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Німецький мікроскоп Carl Zeiss</li>
+                        <li><i class="fas fa-check"></i> Точність до 0.1 мм</li>
+                        <li><i class="fas fa-check"></i> Збереження зуба у 99% випадків</li>
+                        <li><i class="fas fa-check"></i> Безболісна процедура</li>
+                    </ul>
+                    <button class="service-btn" onclick="openModal('microscope')">
+                        <span>Дізнатися більше</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <h3 class="service-title">Лікування карієсу</h3>
+                    <p class="service-description">Сучасне лікування карієсу з використанням німецьких композитних матеріалів та безболісних методик</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Японські пломбувальні матеріали</li>
+                        <li><i class="fas fa-check"></i> Комп'ютерний підбір кольору</li>
+                        <li><i class="fas fa-check"></i> Без болю та дискомфорту</li>
+                        <li><i class="fas fa-check"></i> Гарантія 5 років</li>
+                    </ul>
+                    <button class="service-btn" onclick="openModal('caries')">
+                        <span>Дізнатися більше</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="why-us">
+        <div class="container">
+            <div class="why-us-content">
+                <div class="why-us-text" data-aos="fade-right">
+                    <span class="section-subtitle">Чому обирають нас</span>
+                    <h2 class="section-title">Ми дбаємо про кожну деталь</h2>
+                    <div class="why-items">
+                        <div class="why-item">
+                            <div class="why-number">01</div>
+                            <div class="why-content">
+                                <h4>Індивідуальний підхід</h4>
+                                <p>Розробляємо персональний план лікування для кожного пацієнта</p>
+                            </div>
+                        </div>
+                        <div class="why-item">
+                            <div class="why-number">02</div>
+                            <div class="why-content">
+                                <h4>Сучасні технології</h4>
+                                <p>Використовуємо обладнання останнього покоління</p>
+                            </div>
+                        </div>
+                        <div class="why-item">
+                            <div class="why-number">03</div>
+                            <div class="why-content">
+                                <h4>Комфорт та безпека</h4>
+                                <p>Стерильність, безпека та затишна атмосфера</p>
+                            </div>
+                        </div>
+                        <div class="why-item">
+                            <div class="why-number">04</div>
+                            <div class="why-content">
+                                <h4>Прозора ціна</h4>
+                                <p>Без прихованих платежів, фіксована вартість</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="why-us-images" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=600" alt="Стоматолог" class="why-img-1">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=400" alt="Клініка" class="why-img-2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Наша команда</span>
+                <h2 class="section-title">Провідні спеціалісти</h2>
+                <p class="section-description">Досвідчені лікарі з міжнародними сертифікатами</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400" alt="Головний лікар">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-facebook"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Іванова Олена</h3>
+                        <p class="team-position">Головний лікар, імплантолог</p>
+                        <p class="team-experience">Досвід: 20 років</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400" alt="Ортодонт">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-facebook"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Петренко Андрій</h3>
+                        <p class="team-position">Ортодонт</p>
+                        <p class="team-experience">Досвід: 15 років</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400" alt="Ендодонтист">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-facebook"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Коваленко Марія</h3>
+                        <p class="team-position">Ендодонтист</p>
+                        <p class="team-experience">Досвід: 12 років</p>
+                    </div>
+                </div>
+
+                <div class="team-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400" alt="Терапевт">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#"><i class="fab fa-facebook"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Сидоренко Ігор</h3>
+                        <p class="team-position">Стоматолог-терапевт</p>
+                        <p class="team-experience">Досвід: 10 років</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Відгуки</span>
+                <h2 class="section-title">Що кажуть наші пацієнти</h2>
+                <p class="section-description">Нам довіряють тисячі задоволених клієнтів</p>
+            </div>
+            <div class="reviews-slider">
+                <div class="review-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Робила імплантацію у клініці. Дуже задоволена результатом! Професійний підхід, сучасне обладнання, абсолютно безболісно. Дякую команді!"</p>
+                    <div class="review-author">
+                        <div class="author-image">
+                            <img src="https://i.pravatar.cc/150?img=1" alt="Олена К.">
+                        </div>
+                        <div class="author-info">
+                            <h4 class="author-name">Олена К.</h4>
+                            <p class="author-service">Імплантація</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Носив брекети 1.5 року. Результат перевершив всі очікування! Тепер посміхаюся без комплексів. Рекомендую!"</p>
+                    <div class="review-author">
+                        <div class="author-image">
+                            <img src="https://i.pravatar.cc/150?img=12" alt="Андрій М.">
+                        </div>
+                        <div class="author-info">
+                            <h4 class="author-name">Андрій М.</h4>
+                            <p class="author-service">Брекет-системи</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Лікування під мікроскопом врятувало мій зуб! Думала, що доведеться видаляти, але лікарі зробили неможливе. Дякую!"</p>
+                    <div class="review-author">
+                        <div class="author-image">
+                            <img src="https://i.pravatar.cc/150?img=5" alt="Марія П.">
+                        </div>
+                        <div class="author-info">
+                            <h4 class="author-name">Марія П.</h4>
+                            <p class="author-service">Лікування каналів</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Результати</span>
+                <h2 class="section-title">Наші роботи</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=500" alt="Робота 1">
+                    <div class="gallery-overlay">
+                        <h4>Вініри</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=500" alt="Робота 2">
+                    <div class="gallery-overlay">
+                        <h4>Імплантація</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=500" alt="Робота 3">
+                    <div class="gallery-overlay">
+                        <h4>Відбілювання</h4>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=500" alt="Робота 4">
+                    <div class="gallery-overlay">
+                        <h4>Брекети</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">Контакти</span>
+                <h2 class="section-title">Запишіться на прийом</h2>
+                <p class="section-description">Зв'яжіться з нами зручним способом</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Адреса</h4>
+                            <p>м. Київ, вул. Хрещатик, 1</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Телефон</h4>
+                            <p>+38 (050) 123-45-67</p>
+                            <p>+38 (067) 765-43-21</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <p>info@dentalpremium.ua</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Графік роботи</h4>
+                            <p>Пн-Пт: 9:00 - 20:00</p>
+                            <p>Сб: 10:00 - 18:00</p>
+                            <p>Нд: Вихідний</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Ваше ім'я" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-control" placeholder="Телефон" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Email">
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control" required>
+                                <option value="">Оберіть послугу</option>
+                                <option value="implantation">Імплантація</option>
+                                <option value="braces">Брекет-системи</option>
+                                <option value="microscope">Лікування під мікроскопом</option>
+                                <option value="caries">Лікування карієсу</option>
+                                <option value="other">Інше</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" rows="4" placeholder="Коментар"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>Відправити заявку</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-tooth"></i>
+                        <span>Dental <span class="premium">Premium</span></span>
+                    </div>
+                    <p class="footer-description">Преміум стоматологічна клініка з індивідуальним підходом до кожного пацієнта</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Послуги</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Імплантація</a></li>
+                        <li><a href="#services">Брекет-системи</a></li>
+                        <li><a href="#services">Лікування під мікроскопом</a></li>
+                        <li><a href="#services">Лікування карієсу</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Інформація</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">Про клініку</a></li>
+                        <li><a href="#team">Наші лікарі</a></li>
+                        <li><a href="#reviews">Відгуки</a></li>
+                        <li><a href="#contact">Контакти</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Контакти</h4>
+                    <ul class="footer-contacts">
+                        <li><i class="fas fa-map-marker-alt"></i> м. Київ, вул. Хрещатик, 1</li>
+                        <li><i class="fas fa-phone"></i> +38 (050) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@dentalpremium.ua</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Dental Premium. Всі права захищені.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Політика конфіденційності</a>
+                    <a href="#">Умови використання</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="appointmentModal">
+        <div class="modal-content" data-aos="zoom-in">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <h2 class="modal-title">Записатися на прийом</h2>
+            <form class="modal-form" id="modalForm">
+                <div class="form-group">
+                    <input type="text" class="form-control" placeholder="Ваше ім'я *" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" class="form-control" placeholder="Телефон *" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" class="form-control" placeholder="Email">
+                </div>
+                <div class="form-group">
+                    <select class="form-control" required>
+                        <option value="">Оберіть послугу *</option>
+                        <option value="implantation">Імплантація та видалення</option>
+                        <option value="braces">Брекет-системи</option>
+                        <option value="microscope">Лікування під мікроскопом</option>
+                        <option value="caries">Лікування карієсу</option>
+                        <option value="consultation">Консультація</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <input type="date" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control" rows="3" placeholder="Коментар"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">
+                    <span>Підтвердити запис</span>
+                    <i class="fas fa-check"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
